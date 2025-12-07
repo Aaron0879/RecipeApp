@@ -1,0 +1,52 @@
+[
+  {
+    "id": "breakfast",
+    "name": "Breakfast",
+    "description": "Morning meals and brunch items"
+  },
+  {
+    "id": "lunch",
+    "name": "Lunch",
+    "description": "Midday meals and light dishes"
+  },
+  {
+    "id": "dinner",
+    "name": "Dinner",
+    "description": "Evening meals and hearty dishes"
+  },
+  {
+    "id": "dessert",
+    "name": "Dessert",
+    "description": "Sweet treats and pastries"
+  },
+  {
+    "id": "appetizer",
+    "name": "Appetizer",
+    "description": "Starters and small bites"
+  },
+  {
+    "id": "beverage",
+    "name": "Beverage",
+    "description": "Drinks and smoothies"
+  },
+  {
+    "id": "snack",
+    "name": "Snack",
+    "description": "Quick bites and light refreshments"
+  },
+  {
+    "id": "salad",
+    "name": "Salad",
+    "description": "Fresh vegetable and mixed salads"
+  },
+  {
+    "id": "soup",
+    "name": "Soup",
+    "description": "Hot and cold soups"
+  },
+  {
+    "id": "vegetarian",
+    "name": "Vegetarian",
+    "description": "Plant-based and meat-free dishes"
+  }
+]
